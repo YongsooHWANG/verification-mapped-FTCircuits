@@ -1,0 +1,440 @@
+{
+    "mapping_performance":{
+        "memory":{
+            "current":35.419779,
+            "peak":36.912704
+        },
+        "time":144.79121783701703
+    },
+    "msg":"Success",
+    "option":{
+        "allow_swap":true,
+        "allowable_data_interaction":0,
+        "application":"ftqc",
+        "cost_function":"lap",
+        "decay_factor":0.001,
+        "extended_set_weight":0,
+        "goal":"system_code",
+        "homebase":{
+            "data0":34,
+            "data1":23,
+            "data2":16,
+            "data3":12,
+            "data4":10,
+            "data5":30,
+            "data6":22
+        },
+        "initial_mapping_option":"random",
+        "iteration":50,
+        "lap_depth":1,
+        "mapper":"SABRE",
+        "moveback":true,
+        "optimal_criterion":"number_locations",
+        "postprocessing":false,
+        "prob_best_swap":0.99,
+        "qubit_connectivity":"user"
+    },
+    "result":{
+        "analysis":{
+            "Circuit Depth":6,
+            "Function List":{},
+            "Interaction":null,
+            "KQ":216,
+            "Locations":59,
+            "Qubit":{
+                "Layout Size":{
+                    "height":4,
+                    "length":3,
+                    "width":3
+                },
+                "Qubit":36
+            },
+            "Total Function":0
+        },
+        "checkup":"mapping result is compatible with the given qubit connectivity.",
+        "qchip":{
+            "architecture":3,
+            "device_name":"file_qchip_4x3x3.json",
+            "dimension":{
+                "height":4,
+                "length":3,
+                "width":3
+            },
+            "qubit_connectivity":{
+                "0":[
+                    9,
+                    3,
+                    1
+                ],
+                "1":[
+                    10,
+                    4,
+                    0,
+                    2
+                ],
+                "10":[
+                    1,
+                    19,
+                    13,
+                    9,
+                    11
+                ],
+                "11":[
+                    2,
+                    20,
+                    14,
+                    10
+                ],
+                "12":[
+                    3,
+                    21,
+                    9,
+                    15,
+                    13
+                ],
+                "13":[
+                    4,
+                    22,
+                    10,
+                    16,
+                    12,
+                    14
+                ],
+                "14":[
+                    5,
+                    23,
+                    11,
+                    17,
+                    13
+                ],
+                "15":[
+                    6,
+                    24,
+                    12,
+                    16
+                ],
+                "16":[
+                    7,
+                    25,
+                    13,
+                    15,
+                    17
+                ],
+                "17":[
+                    8,
+                    26,
+                    14,
+                    16
+                ],
+                "18":[
+                    9,
+                    27,
+                    21,
+                    19
+                ],
+                "19":[
+                    10,
+                    28,
+                    22,
+                    18,
+                    20
+                ],
+                "2":[
+                    11,
+                    5,
+                    1
+                ],
+                "20":[
+                    11,
+                    29,
+                    23,
+                    19
+                ],
+                "21":[
+                    12,
+                    30,
+                    18,
+                    24,
+                    22
+                ],
+                "22":[
+                    13,
+                    31,
+                    19,
+                    25,
+                    21,
+                    23
+                ],
+                "23":[
+                    14,
+                    32,
+                    20,
+                    26,
+                    22
+                ],
+                "24":[
+                    15,
+                    33,
+                    21,
+                    25
+                ],
+                "25":[
+                    16,
+                    34,
+                    22,
+                    24,
+                    26
+                ],
+                "26":[
+                    17,
+                    35,
+                    23,
+                    25
+                ],
+                "27":[
+                    18,
+                    30,
+                    28
+                ],
+                "28":[
+                    19,
+                    31,
+                    27,
+                    29
+                ],
+                "29":[
+                    20,
+                    32,
+                    28
+                ],
+                "3":[
+                    12,
+                    0,
+                    6,
+                    4
+                ],
+                "30":[
+                    21,
+                    27,
+                    33,
+                    31
+                ],
+                "31":[
+                    22,
+                    28,
+                    34,
+                    30,
+                    32
+                ],
+                "32":[
+                    23,
+                    29,
+                    35,
+                    31
+                ],
+                "33":[
+                    24,
+                    30,
+                    34
+                ],
+                "34":[
+                    25,
+                    31,
+                    33,
+                    35
+                ],
+                "35":[
+                    26,
+                    32,
+                    34
+                ],
+                "4":[
+                    13,
+                    1,
+                    7,
+                    3,
+                    5
+                ],
+                "5":[
+                    14,
+                    2,
+                    8,
+                    4
+                ],
+                "6":[
+                    15,
+                    3,
+                    7
+                ],
+                "7":[
+                    16,
+                    4,
+                    6,
+                    8
+                ],
+                "8":[
+                    17,
+                    5,
+                    7
+                ],
+                "9":[
+                    0,
+                    18,
+                    12,
+                    10
+                ]
+            }
+        },
+        "system_code":{
+            "circuit":{
+                "0":[
+                    "hl-CNOT 26,23",
+                    "vv-SWAP 29,20",
+                    "hl-SWAP 31,34",
+                    "vv-SWAP 13,22",
+                    "vv-SWAP 14,5",
+                    "hw-SWAP 17,16",
+                    "hw-SWAP 9,10",
+                    "vv-SWAP 11,2",
+                    "hl-SWAP 7,4",
+                    "hl-SWAP 15,12",
+                    "hl-SWAP 0,3",
+                    "vv-SWAP 21,30"
+                ],
+                "1":[
+                    "MeasX 26 -> 26",
+                    "hl-CNOT 14,17",
+                    "hl-SWAP 32,29",
+                    "vv-SWAP 16,7",
+                    "vv-SWAP 10,1",
+                    "vv-CNOT 0,9",
+                    "hl-SWAP 18,21",
+                    "MeasX-Waiting 23",
+                    "MeasX-Waiting 13",
+                    "MeasX-Waiting 31",
+                    "MeasX-Waiting 15"
+                ],
+                "2":[
+                    "MeasX 14 -> 14",
+                    "hw-CNOT 32,31",
+                    "hw-CNOT 16,15",
+                    "MeasX 0 -> 0",
+                    "vv-SWAP 19,10",
+                    "MeasX-Waiting 23",
+                    "MeasX-Waiting 9",
+                    "MeasX-Waiting 18",
+                    "MeasX-Waiting 13",
+                    "MeasX-Waiting 17"
+                ],
+                "3":[
+                    "MeasX 32 -> 32",
+                    "MeasX 16 -> 16",
+                    "hl-SWAP 34,31",
+                    "hl-SWAP 14,11",
+                    "hw-CNOT 19,18",
+                    "hw-SWAP 10,9",
+                    "hl-SWAP 12,15",
+                    "MeasX-Waiting 23",
+                    "MeasX-Waiting 13",
+                    "MeasX-Waiting 17"
+                ],
+                "4":[
+                    "hw-CNOT 14,13",
+                    "MeasX 19 -> 19",
+                    "hw-SWAP 16,17",
+                    "vv-SWAP 27,18",
+                    "MeasX-Waiting 23",
+                    "MeasX-Waiting 10",
+                    "MeasX-Waiting 34",
+                    "MeasX-Waiting 12"
+                ],
+                "5":[
+                    "MeasX 14 -> 14",
+                    "hl-SWAP 30,27",
+                    "vv-SWAP 22,13",
+                    "MeasX-Waiting 23",
+                    "MeasX-Waiting 10",
+                    "MeasX-Waiting 16",
+                    "MeasX-Waiting 34",
+                    "MeasX-Waiting 12"
+                ]
+            },
+            "final_mapping":{
+                "data0":34,
+                "data1":23,
+                "data2":16,
+                "data3":12,
+                "data4":10,
+                "data5":30,
+                "data6":22,
+                "dummy0":4,
+                "dummy1":8,
+                "dummy10":6,
+                "dummy11":20,
+                "dummy12":29,
+                "dummy13":3,
+                "dummy14":33,
+                "dummy15":15,
+                "dummy16":21,
+                "dummy17":18,
+                "dummy18":13,
+                "dummy19":1,
+                "dummy2":35,
+                "dummy20":28,
+                "dummy21":27,
+                "dummy3":25,
+                "dummy4":5,
+                "dummy5":31,
+                "dummy6":9,
+                "dummy7":7,
+                "dummy8":2,
+                "dummy9":24,
+                "magic0":32,
+                "magic1":26,
+                "magic2":11,
+                "magic3":17,
+                "magic4":0,
+                "magic5":19,
+                "magic6":14
+            },
+            "initial_mapping":{
+                "data0":34,
+                "data1":23,
+                "data2":16,
+                "data3":12,
+                "data4":10,
+                "data5":30,
+                "data6":22,
+                "dummy0":7,
+                "dummy1":8,
+                "dummy10":6,
+                "dummy11":29,
+                "dummy12":32,
+                "dummy13":0,
+                "dummy14":33,
+                "dummy15":15,
+                "dummy16":18,
+                "dummy17":27,
+                "dummy18":13,
+                "dummy19":9,
+                "dummy2":35,
+                "dummy20":28,
+                "dummy21":21,
+                "dummy3":25,
+                "dummy4":14,
+                "dummy5":31,
+                "dummy6":19,
+                "dummy7":17,
+                "dummy8":11,
+                "dummy9":24,
+                "magic0":20,
+                "magic1":26,
+                "magic2":5,
+                "magic3":4,
+                "magic4":3,
+                "magic5":1,
+                "magic6":2
+            }
+        }
+    }
+}
