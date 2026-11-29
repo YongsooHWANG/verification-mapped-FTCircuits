@@ -1,0 +1,23 @@
+{
+  "name": "steane",
+  "n": 7,
+  "k": 1,
+  "distance": 3,
+  "css": true,
+  "preparation_label_aliases": {
+    "ancilla": ["syndrome"]
+  },
+  "stabilizer_generators": [
+    "XXIIXXI",
+    "XIXIXIX",
+    "IIIXXXX",
+    "ZZIIZZI",
+    "ZIZIZIZ",
+    "IIIZZZZ"
+  ],
+  "logical_operators": {
+    "zero": "ZZZZZZZ",
+    "plus": "XXXXXXX"
+  },
+  "qubit_order": "Logical label order data0..data6 (or ancilla0..ancilla6), not physical position."
+}

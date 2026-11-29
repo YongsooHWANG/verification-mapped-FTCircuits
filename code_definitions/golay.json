@@ -1,0 +1,38 @@
+{
+  "name": "golay",
+  "n": 23,
+  "k": 1,
+  "distance": 7,
+  "css": true,
+  "stabilizer_generators": [
+    "IXIIXIIXXXXXIIIIIIIIIIX",
+    "XIIXIIXXXXXIIIIIIIIIIXI",
+    "IXXIXXXIIIXXIIIIIIIIXII",
+    "XXIXXXIIIXXIIIIIIIIXIII",
+    "XXXXIIIXIIXXIIIIIIXIIII",
+    "XIXIXIXXXIIXIIIIIXIIIII",
+    "IIIXXXXIXXIXIIIIXIIIIII",
+    "IIXXXXIXXIXIIIIXIIIIIII",
+    "IXXXXIXXIXIIIIXIIIIIIII",
+    "XXXXIXXIXIIIIXIIIIIIIII",
+    "XIXIIXIIXXXXXIIIIIIIIII",
+    "IZIIZIIZZZZZIIIIIIIIIIZ",
+    "ZIIZIIZZZZZIIIIIIIIIIZI",
+    "IZZIZZZIIIZZIIIIIIIIZII",
+    "ZZIZZZIIIZZIIIIIIIIZIII",
+    "ZZZZIIIZIIZZIIIIIIZIIII",
+    "ZIZIZIZZZIIZIIIIIZIIIII",
+    "IIIZZZZIZZIZIIIIZIIIIII",
+    "IIZZZZIZZIZIIIIZIIIIIII",
+    "IZZZZIZZIZIIIIZIIIIIIII",
+    "ZZZZIZZIZIIIIZIIIIIIIII",
+    "ZIZIIZIIZZZZZIIIIIIIIII"
+  ],
+  "logical_operators": {
+    "zero": "ZZZZZZZZZZZZZZZZZZZZZZZ",
+    "plus": "XXXXXXXXXXXXXXXXXXXXXXX"
+  },
+  "qubit_order": "Logical label order data0..data22 (or ancilla0..ancilla22), matching Eq. (2.1), checked against all three Golay_code encoders.",
+  "source": "https://www.rintonpress.com/xxqic12/qic-12-1112/1034-1080.pdf",
+  "source_location": "Paetznick and Reichardt (2012), Eq. (2.1), qubits indexed left to right 0..22."
+}
