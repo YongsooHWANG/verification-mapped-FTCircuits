@@ -68,6 +68,7 @@ python verify_steane_circuits.py --target-path /path/to/steane/circuits --recurs
 This script reports circuit failures in its printed results; it does not set a
 nonzero exit status merely because a circuit fails verification.
 
+<!--
 ## Four-block Golay verification
 
 The protocol prepares four encoded zero blocks, then performs two verification
@@ -149,6 +150,8 @@ The Steane integration test requires `Arch-0`. Golay integration tests expect th
 original three architecture folders, including `3D Cube`. Default local roots
 are `DB-Circuits/steane_code_circuits` and `Golay_code`, respectively.
 GitHub Actions runs the DB-free tests and both CLI help commands.
+
+-->
 
 ## Authors
 - Yongsoo Hwang (ETRI, Quantum Technology Research Department), yhwang@etri.re.kr
